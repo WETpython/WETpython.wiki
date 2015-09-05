@@ -1,6 +1,6 @@
 ### WETpy: Water and Environment Tools in Python
 
-**Modleu: Equipment**
+**Module: Equipment**
 * EQ_pump_p()
 
 **Module: Hydrology**
