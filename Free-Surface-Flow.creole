@@ -1,5 +1,5 @@
 
-### Uniform Flow heigh
+### Uniform flow heigh
 Function:
 FSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)
 
