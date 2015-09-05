@@ -7,7 +7,7 @@
 Definition of variables:
 * `q`, flow - m3/s;
 * `k`,  roughness coefficient - m;
-* `kvisc`, kinematic viscosity of the fluid;
+* `kvisc`, kinematic viscosity of the fluid - m2/s;
 * `d`, internal diameter - m.
 
 **About:**
