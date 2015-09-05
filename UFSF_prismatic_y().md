@@ -1,4 +1,4 @@
-**Import:** `UniformFreeSurfaceFlow` 
+**Module:** `UniformFreeSurfaceFlow` 
 
 **Function:**
 
