@@ -19,7 +19,7 @@ It will solve the uniform flow height.
 
 ** Sample code **
 
-    from FreeSurfaceFlow import*
+    from UniformFreeSurfaceFlow  import*
 
     q=float(input("q (m3/s): "))
     n=float(input("n: "))
