@@ -16,6 +16,7 @@
 * FSF_prismatic_y() - calculate the uniform flow heigh of a prismatic channel
 * FSF_prismatic_q() - calculate the uniform flow of a prismatic channel
 
+**Note:** all units are expressed according to IS.
 
 
  
