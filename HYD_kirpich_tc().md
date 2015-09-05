@@ -25,7 +25,7 @@ It will calculate the time of concentration of a river.
 
 _Input data:_
 
-    L (km): 100
+    L (km): 100.
     s (%): .5
 
 _Results:_
