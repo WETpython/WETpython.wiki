@@ -1,8 +1,6 @@
-**Module:** UniformFreeSurfaceFlow 
+**Import:** `UniformFreeSurfaceFlow` 
 
-In this module it will be developed the uniform free surface flow.
-
-**Function**
+**Function:**
 
 **`FSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)`**
 
@@ -15,9 +13,11 @@ Definition of variables:
 * `maxerror`, maximum "y" error between two iterations before stop, m;
 * `maxiter`, maximum number of iterations.
 
+**About:**
+
 It will solve the uniform flow height.
 
-** Sample code **
+**Sample code**
 
     from UniformFreeSurfaceFlow  import*
 
@@ -32,7 +32,7 @@ It will solve the uniform flow height.
 
     print("y:",y,"err:",err,"iter:",iter)
 
-Input data:
+_Input data:_
 
     q (m3/s): 5.0
     n: 0.013333
@@ -43,6 +43,6 @@ Input data:
     maxerror (m): .001
     maxiter (#): 100
 
-Results:
+_Results:_
 
     y: 0.733302807338 m  err: 0.000985810802693 m  #iter: 42
