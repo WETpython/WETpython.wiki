@@ -17,7 +17,7 @@ Definition of variables:
 
 It will solve the uniform flow height.
 
-###Sample code
+** Sample code **
 
     from FreeSurfaceFlow import*
 
