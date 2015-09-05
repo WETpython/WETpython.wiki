@@ -4,7 +4,7 @@
 * EQ_pump_p()
 
 **Module: Hydrology**
-* HYD_kirpich_tc() - time of concentration of a river according to A.Z. Kirpich equation
+* HYD_kirpich_tc() - time of concentration of a river according to the A.Z. Kirpich equation
 
 **Module: UniformPressurizedFlow**
 * HW_f() - Hazen Williams friction loss
