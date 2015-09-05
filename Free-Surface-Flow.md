@@ -1,3 +1,8 @@
+# Module: UniformFreeSurfaceFlow
+
+In this module it will be developed the uniform free surface flow.
+
+## Functions
 
 **`FSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)`**
 
