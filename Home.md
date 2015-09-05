@@ -1,6 +1,6 @@
 ### WETpy: Water and Environment Tools in Python
 
-**Module: Hydrology
+**Module: Hydrology**
 * HYD_kirpich_tc() - time of concentration of a river according to A.Z. Kirpich equation
 
 **Module: UniformPressurizedFlow**
