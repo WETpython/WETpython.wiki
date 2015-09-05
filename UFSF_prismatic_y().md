@@ -2,7 +2,7 @@
 
 **Function:**
 
-**`FSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)`**
+**`UFSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)`**
 
 Definition of variables:
 * `q`, flow - m3/s;
@@ -34,7 +34,9 @@ Channel sections considerations:
     mr=float(input("mr (1/mr): "))
     maxerror=float(input("maxerror (m): "))
     maxiter=float(input("maxiter (#): "))
-
+    
+    (y,err,iter) = UFSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)
+    
     print("y:",y,"err:",err,"iter:",iter)
 
 _Input data:_
