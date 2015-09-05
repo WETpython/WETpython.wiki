@@ -43,7 +43,6 @@ _Input data:_
     b (m): 3.0
     ml (1/ml): 1.0
     mr (1/mr): 3.0
-    q: 4.99313936627 m3/s
 
 _Results:_
 
