@@ -12,7 +12,7 @@ Definition of variables:
 
 **About:**
 
-Calculate the power of a pump, expressed in Watts (W).
+Calculate the power of a pump, expressed in Watt (W).
 
 **Sample code**
 
