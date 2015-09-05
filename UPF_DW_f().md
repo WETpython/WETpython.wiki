@@ -11,7 +11,7 @@ Definition of variables:
 
 **About:**
 
-Calculate the friction loss in a pipe, with uniform flow and turbulent regime according to the Darcy Weysbach equation.
+Calculate the friction loss in a pipe, with uniform flow and turbulent regime according to the Darcy Weisbach equation.
 
 **Sample code**
 
@@ -28,9 +28,9 @@ Calculate the friction loss in a pipe, with uniform flow and turbulent regime ac
 _Input data:_
 
     q (m3/s): 1.0
-    f: 100.
+    f: .025
     d (m): .75
 
 _Results:_
 
-    fl: 0.00864203591232 m/m
+    fl: 0.00870769598078 m/m
