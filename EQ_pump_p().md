@@ -16,7 +16,7 @@ Calculate the power of a pump, expressed in Watt (W).
 
 **Sample code**
 
-from Equipment import*
+    from Equipment import*
 
     q = float(input("q (m3/s): "))
     h = float(input("h (m): "))
