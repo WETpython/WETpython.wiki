@@ -23,7 +23,7 @@ Calculate the friction loss in a pipe, with uniform flow and turbulent regime ac
 
     fl = UPF_DW_f(q,f,d)
 
-    print("f:",f,"m/m")
+    print("fl:",fl,"m/m")
 
 _Input data:_
 
