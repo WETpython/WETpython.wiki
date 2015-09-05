@@ -22,32 +22,29 @@ Channel sections considerations:
 
 **Sample code**
 
-    from UniformFreeSurfaceFlow  import*
+    from UniformFreeSurfaceFlow import*
 
-    q=float(input("q (m3/s): "))
+    y=float(input("y (m): "))
     n=float(input("n: "))
     s=float(input("s (m/m): "))
     b=float(input("b (m): "))
     ml=float(input("ml (1/ml): "))
     mr=float(input("mr (1/mr): "))
-    maxerror=float(input("maxerror (m): "))
-    maxiter=float(input("maxiter (#): "))
-    
-    (y,err,iter) = UFSF_prismatic_y(q, n, s, b, ml, mr, maxerror, maxiter)
-    
-    print("y:",y,"err:",err,"iter:",iter)
+
+    q = UFSF_prismatic_q(y, n, s, b, ml, mr)
+
+    print("q:",q,"m3/s")
 
 _Input data:_
 
-    q (m3/s): 5.0
-    n: 0.013333
-    s (m/m): .001
+    y (m): 0.7333
+    n: 0.0133333
+    s (m/m): 0.001
     b (m): 3.0
     ml (1/ml): 1.0
     mr (1/mr): 3.0
-    maxerror (m): .001
-    maxiter (#): 100
+    q: 4.99313936627 m3/s
 
 _Results:_
 
-    y: 0.733302807338 m  err: 0.000985810802693 m  #iter: 42
+    q: 4.99313936627 m3/s
